@@ -1,2 +1,2 @@
-# global_game_jam_2022
+# Limbo Split
  A 2D game made in Unreal Engine
